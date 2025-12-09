@@ -10,8 +10,11 @@ body {
   font-family: "Montserrat", serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
 }
-
+section {
+  scroll-margin-top: 120px;
+}
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -175,4 +178,207 @@ body {
   font-size: 1.1rem;
   color: #5c4b3d;
   margin-bottom: 20px;
+}
+/* menu */
+.menu {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+.menu h2 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 30px;
+  color: #8b5e3c;
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.menu-card,
+.special-menu-item {
+  background-color: #fff3e6;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.menu-card img,
+.special-menu-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+.menu-card h3,
+.special-menu-item h3 {
+  margin-bottom: 15px;
+  color: #8b5e3c;
+}
+.menu-card p,
+.special-menu-item p {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+.menu-card:hover,
+.special-menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+.special-menu-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.featured h2 {
+  font-size: 2.6rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #8b5e3c;
+  font-family: "Satisfy";
+}
+.featured p {
+  font-size: 1.1rem;
+  font-style: italic;
+  margin: 0 50px;
+  padding: 20px 60px;
+  text-align: center;
+  font-family: monospace;
+  margin-bottom: 10px;
+}
+.order-btn {
+  width: 150px;
+  display: block;
+  background-color: #c97b4e;
+  color: #5c4b3d;
+  text-decoration: none;
+  text-align: center;
+  padding: 6px 18px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  border-radius: 20px;
+  margin: 50px auto;
+  box-shadow: 0 5px 10px #8b5e3c;
+}
+.order-btn:hover {
+  background-color: #8b5e3c;
+  color: #c97b4e;
+  box-shadow: 0 5px 10px #c6a87e;
+  transform: translateY(-5px);
+  transition: transfrom 0.3s ease;
+}
+/* testimonials */
+.testimonials {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+.testimonials h2 {
+  color: #8b5e3c;
+  margin-bottom: 40px;
+  font-size: 2.5em;
+}
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+.testimonials-card {
+  background-color: #fff3e6;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s;
+}
+.testimonials-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+.testimonials-card h4 {
+  color: #8b5e3c;
+  margin-top: 10px;
+}
+.testimonials-card .stars {
+  color: #f39c12;
+  margin-top: 10px;
+}
+.testimonials-card:hover {
+  transform: translateY(-5px);
+}
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* footer */
+.footer {
+  background-color: #c97b4e;
+  color: #382f28;
+  padding: 60px 20px 30px;
+  margin-top: 60px;
+}
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+.footer-box .logo {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+}
+.footer-box > p {
+  font-size: 16px;
+  font-weight: 600;
+}
+.footer-box h3 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  border-bottom: 2.5px solid #665433;
+  width: fit-content;
+  padding-bottom: 5px;
+}
+.footer-box ul {
+  list-style-type: none;
+}
+.footer-box ul li {
+  margin: 8px 0;
+}
+.footer-box ul li a {
+  text-decoration: none;
+  color: #382f28;
+  transition: 0.3s;
+  font-weight: 600;
+}
+.social a {
+  font-size: 1.7rem;
+  margin-right: 10px;
+  font-size: 600;
+  transition: transform 0.3s;
+}
+.social a :hover {
+  transform: scale(1.2);
+}
+.footer-credit,
+.dev-credit {
+  text-align: center;
+  margin-top: 20px;
+  opacity: 0.8;
+  font-size: 1.13em;
+  font-weight: 500;
 }
